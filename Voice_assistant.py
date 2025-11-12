@@ -61,7 +61,7 @@ class Config:
     OPENWEATHER_API_KEY = "edfa0013aa40e992303ec255bf4f9939"
     NEWS_API_KEY = "pub_8160497108134253b52232c9bcf7b4a0"
     EMAIL_ADDRESS = "omkarmourya8369@gmail.com"
-    EMAIL_PASSWORD = "Nikki@0203"
+    EMAIL_PASSWORD = ""
     SMTP_SERVER = "smtp.gmail.com"
     SMTP_PORT = 587
 
