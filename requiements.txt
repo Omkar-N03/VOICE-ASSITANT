@@ -1,0 +1,8 @@
+# Core Voice and Speech Recognition
+SpeechRecognition
+PyAudio 
+pyttsx3
+requests
+wikipedia
+pyjokes
+
